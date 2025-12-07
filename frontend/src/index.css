@@ -1,0 +1,46 @@
+:root{
+  --primary: #228B22;
+  --light-bg: #F4FFF4;
+  --card-radius: 12px;
+}
+
+body {
+  background: var(--light-bg);
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+/* simple card utility */
+.card-custom {
+  background: #fff;
+  border-radius: var(--card-radius);
+  box-shadow: 0 6px 18px rgba(165, 133, 133, 0.06);
+  padding: 1.25rem;
+}
+
+/* header and sidebar visuals */
+.sidebar {
+  background: #f2f5f4;
+  border-right: 1px solid rgba(0,0,0,0.06);
+  min-height: 100vh;
+  min-width: 40vh;
+  font-size: large;
+}
+
+.app-header {
+  background: #81cb69;
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+
+.btn-primary-custom {
+  background: var(--primary);
+  border-color: var(--primary);
+}
+
+.text-primary-custom {
+  color: var(--primary);
+}
+
+/* small responsive tweaks */
+@media (max-width: 992px) {
+  .sidebar { display: none; }
+}
